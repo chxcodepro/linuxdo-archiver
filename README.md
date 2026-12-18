@@ -15,7 +15,7 @@ linux.do 的新帖一发出来，就记到本机一份。浏览器开着、关�
 
 ## 安装
 
-**用安装程序（在别的电脑上装，或想在「设置 → 应用」里能卸载）**：运行 `dist\LinuxDoArchiver-Setup-日期.exe`。
+**用安装程序（在别的电脑上装，或想在「设置 → 应用」里能卸载）**：在 [Releases](https://github.com/chxcodepro/linuxdo-archiver/releases) 下载 `LinuxDoArchiver-Setup-日期.exe` 运行（自己打包的在 `dist` 里）。
 
 - 不需要管理员权限，装在当前用户名下。
 - 默认装到 `D:\project_resource\LinuxDoArchiver`；电脑没有 D 盘时，装到 `%LOCALAPPDATA%\Programs\LinuxDoArchiver`。安装时可以改目录。
@@ -89,4 +89,4 @@ python -m unittest discover -s tests
 ```
 
 - `tests/feed_sample.py`：模拟扩展，把一份真实数据交给正在运行的程序，用来看页面效果。
-- `tests/shots.sh`：用无界面 Chrome 截日屏、夜屏在电脑和手机宽度下的图，放在 `tests/shots/`。截图用页面自带的演示数据（网址加 `?demo=1`，只在页面里演示，不会动你的存档）。
+- `tests/shots.sh`：用无界面 Chrome 截日屏、夜屏在电脑和手机宽度下的图，放在 `tests/shots/`。截图用页面自带的演示数据（网址加 `?demo=1`，只在页面里演示，不会动你的存档）。演示数据 `server/static/preview/topics.json` 和 `tests/sample_ext_data.json` 里的帖子、用户名都是编的，不要换成真实帖子。
