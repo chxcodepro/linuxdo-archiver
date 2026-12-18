@@ -1,0 +1,1191 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T17:28:18+00:00",
+  "title": "Design System: 新帖存档",
+  "extensions": {
+    "colorMeta": {
+      "night-board": {
+        "role": "neutral",
+        "displayName": "屏黑 Board Black",
+        "canonical": "#0D0F12",
+        "cssVar": "--board",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.005 258.4)",
+          "oklch(26% 0.007 258.4)",
+          "oklch(38% 0.007 258.4)",
+          "oklch(49% 0.007 258.4)",
+          "oklch(61% 0.007 258.4)",
+          "oklch(72% 0.007 258.4)",
+          "oklch(84% 0.005 258.4)",
+          "oklch(95% 0.002 258.4)"
+        ]
+      },
+      "night-panel": {
+        "role": "neutral",
+        "displayName": "阅读区黑 Reader Panel",
+        "canonical": "#14171B",
+        "cssVar": "--panel",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.006 255.6)",
+          "oklch(26% 0.009 255.6)",
+          "oklch(38% 0.009 255.6)",
+          "oklch(49% 0.009 255.6)",
+          "oklch(61% 0.009 255.6)",
+          "oklch(72% 0.009 255.6)",
+          "oklch(84% 0.007 255.6)",
+          "oklch(95% 0.002 255.6)"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "米白 Platform Ivory",
+        "canonical": "#ECE8DD",
+        "cssVar": "--ink",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.010 90.2)",
+          "oklch(26% 0.015 90.2)",
+          "oklch(38% 0.015 90.2)",
+          "oklch(49% 0.015 90.2)",
+          "oklch(61% 0.015 90.2)",
+          "oklch(72% 0.015 90.2)",
+          "oklch(84% 0.011 90.2)",
+          "oklch(95% 0.004 90.2)"
+        ]
+      },
+      "night-strong": {
+        "role": "neutral",
+        "displayName": "纯白 Strong",
+        "canonical": "#FFFFFF",
+        "cssVar": "--strong",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(49% 0.000 0.0)",
+          "oklch(61% 0.000 0.0)",
+          "oklch(72% 0.000 0.0)",
+          "oklch(84% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "night-sub": {
+        "role": "neutral",
+        "displayName": "站台灰 Platform Gray",
+        "canonical": "#8E8B84",
+        "cssVar": "--sub",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.007 87.5)",
+          "oklch(26% 0.011 87.5)",
+          "oklch(38% 0.011 87.5)",
+          "oklch(49% 0.011 87.5)",
+          "oklch(61% 0.011 87.5)",
+          "oklch(72% 0.011 87.5)",
+          "oklch(84% 0.008 87.5)",
+          "oklch(95% 0.003 87.5)"
+        ]
+      },
+      "night-dim": {
+        "role": "neutral",
+        "displayName": "暗灰 Dim（只给滚动条）",
+        "canonical": "#5F5D58",
+        "cssVar": "--dim",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.006 88.7)",
+          "oklch(26% 0.008 88.7)",
+          "oklch(38% 0.008 88.7)",
+          "oklch(49% 0.008 88.7)",
+          "oklch(61% 0.008 88.7)",
+          "oklch(72% 0.008 88.7)",
+          "oklch(84% 0.006 88.7)",
+          "oklch(95% 0.002 88.7)"
+        ]
+      },
+      "night-time": {
+        "role": "primary",
+        "displayName": "发车琥珀 Departure Amber",
+        "canonical": "#F5A623",
+        "cssVar": "--time",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.108 73.0)",
+          "oklch(26% 0.159 73.0)",
+          "oklch(38% 0.159 73.0)",
+          "oklch(49% 0.159 73.0)",
+          "oklch(61% 0.159 73.0)",
+          "oklch(72% 0.159 73.0)",
+          "oklch(84% 0.114 73.0)",
+          "oklch(95% 0.040 73.0)"
+        ]
+      },
+      "night-sel": {
+        "role": "primary",
+        "displayName": "当前行底 Current Row",
+        "canonical": "#1E2228",
+        "cssVar": "--sel",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.009 258.4)",
+          "oklch(26% 0.013 258.4)",
+          "oklch(38% 0.013 258.4)",
+          "oklch(49% 0.013 258.4)",
+          "oklch(61% 0.013 258.4)",
+          "oklch(72% 0.013 258.4)",
+          "oklch(84% 0.009 258.4)",
+          "oklch(95% 0.003 258.4)"
+        ]
+      },
+      "night-hover": {
+        "role": "neutral",
+        "displayName": "悬停底 Row Hover",
+        "canonical": "#13161A",
+        "cssVar": "--hover",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.006 255.6)",
+          "oklch(26% 0.009 255.6)",
+          "oklch(38% 0.009 255.6)",
+          "oklch(49% 0.009 255.6)",
+          "oklch(61% 0.009 255.6)",
+          "oklch(72% 0.009 255.6)",
+          "oklch(84% 0.007 255.6)",
+          "oklch(95% 0.002 255.6)"
+        ]
+      },
+      "night-chip": {
+        "role": "neutral",
+        "displayName": "按钮底 Chip",
+        "canonical": "#1A1D22",
+        "cssVar": "--chip",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.007 260.7)",
+          "oklch(26% 0.011 260.7)",
+          "oklch(38% 0.011 260.7)",
+          "oklch(49% 0.011 260.7)",
+          "oklch(61% 0.011 260.7)",
+          "oklch(72% 0.011 260.7)",
+          "oklch(84% 0.008 260.7)",
+          "oklch(95% 0.003 260.7)"
+        ]
+      },
+      "night-chip-hi": {
+        "role": "neutral",
+        "displayName": "按钮悬停 Chip Hover",
+        "canonical": "#23272E",
+        "cssVar": "--chip-hi",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.010 261.7)",
+          "oklch(26% 0.014 261.7)",
+          "oklch(38% 0.014 261.7)",
+          "oklch(49% 0.014 261.7)",
+          "oklch(61% 0.014 261.7)",
+          "oklch(72% 0.014 261.7)",
+          "oklch(84% 0.010 261.7)",
+          "oklch(95% 0.004 261.7)"
+        ]
+      },
+      "night-on": {
+        "role": "neutral",
+        "displayName": "按下底 Pressed",
+        "canonical": "#ECE8DD",
+        "cssVar": "--on",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.010 90.2)",
+          "oklch(26% 0.015 90.2)",
+          "oklch(38% 0.015 90.2)",
+          "oklch(49% 0.015 90.2)",
+          "oklch(61% 0.015 90.2)",
+          "oklch(72% 0.015 90.2)",
+          "oklch(84% 0.011 90.2)",
+          "oklch(95% 0.004 90.2)"
+        ]
+      },
+      "night-on-ink": {
+        "role": "neutral",
+        "displayName": "按下字 Pressed Ink",
+        "canonical": "#0D0F12",
+        "cssVar": "--on-ink",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.005 258.4)",
+          "oklch(26% 0.007 258.4)",
+          "oklch(38% 0.007 258.4)",
+          "oklch(49% 0.007 258.4)",
+          "oklch(61% 0.007 258.4)",
+          "oklch(72% 0.007 258.4)",
+          "oklch(84% 0.005 258.4)",
+          "oklch(95% 0.002 258.4)"
+        ]
+      },
+      "night-field": {
+        "role": "neutral",
+        "displayName": "输入框底 Field",
+        "canonical": "#13161A",
+        "cssVar": "--field",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.006 255.6)",
+          "oklch(26% 0.009 255.6)",
+          "oklch(38% 0.009 255.6)",
+          "oklch(49% 0.009 255.6)",
+          "oklch(61% 0.009 255.6)",
+          "oklch(72% 0.009 255.6)",
+          "oklch(84% 0.007 255.6)",
+          "oklch(95% 0.002 255.6)"
+        ]
+      },
+      "night-line": {
+        "role": "neutral",
+        "displayName": "发丝线 Hairline",
+        "canonical": "rgba(236, 232, 221, .11)",
+        "cssVar": "--line",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.010 90.2)",
+          "oklch(26% 0.015 90.2)",
+          "oklch(38% 0.015 90.2)",
+          "oklch(49% 0.015 90.2)",
+          "oklch(61% 0.015 90.2)",
+          "oklch(72% 0.015 90.2)",
+          "oklch(84% 0.011 90.2)",
+          "oklch(95% 0.004 90.2)"
+        ]
+      },
+      "night-ok": {
+        "role": "status",
+        "displayName": "可读绿 Ready Green",
+        "canonical": "#3CC488",
+        "cssVar": "--ok",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.099 159.9)",
+          "oklch(26% 0.146 159.9)",
+          "oklch(38% 0.146 159.9)",
+          "oklch(49% 0.146 159.9)",
+          "oklch(61% 0.146 159.9)",
+          "oklch(72% 0.146 159.9)",
+          "oklch(84% 0.105 159.9)",
+          "oklch(95% 0.037 159.9)"
+        ]
+      },
+      "night-warn": {
+        "role": "status",
+        "displayName": "待办琥珀 Pending Amber",
+        "canonical": "#F5A623",
+        "cssVar": "--warn",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.108 73.0)",
+          "oklch(26% 0.159 73.0)",
+          "oklch(38% 0.159 73.0)",
+          "oklch(49% 0.159 73.0)",
+          "oklch(61% 0.159 73.0)",
+          "oklch(72% 0.159 73.0)",
+          "oklch(84% 0.114 73.0)",
+          "oklch(95% 0.040 73.0)"
+        ]
+      },
+      "night-bad": {
+        "role": "status",
+        "displayName": "故障红 Fault Red",
+        "canonical": "#F0666B",
+        "cssVar": "--bad",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.116 20.6)",
+          "oklch(26% 0.170 20.6)",
+          "oklch(38% 0.170 20.6)",
+          "oklch(49% 0.170 20.6)",
+          "oklch(61% 0.170 20.6)",
+          "oklch(72% 0.170 20.6)",
+          "oklch(84% 0.122 20.6)",
+          "oklch(95% 0.043 20.6)"
+        ]
+      },
+      "night-hold-fill": {
+        "role": "primary",
+        "displayName": "长按灌满 Hold Fill",
+        "canonical": "rgba(245, 166, 35, .32)",
+        "cssVar": "--hold-fill",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.108 73.0)",
+          "oklch(26% 0.159 73.0)",
+          "oklch(38% 0.159 73.0)",
+          "oklch(49% 0.159 73.0)",
+          "oklch(61% 0.159 73.0)",
+          "oklch(72% 0.159 73.0)",
+          "oklch(84% 0.114 73.0)",
+          "oklch(95% 0.040 73.0)"
+        ]
+      },
+      "night-code": {
+        "role": "neutral",
+        "displayName": "代码块底 Code",
+        "canonical": "#0D0F12",
+        "cssVar": "--code",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.005 258.4)",
+          "oklch(26% 0.007 258.4)",
+          "oklch(38% 0.007 258.4)",
+          "oklch(49% 0.007 258.4)",
+          "oklch(61% 0.007 258.4)",
+          "oklch(72% 0.007 258.4)",
+          "oklch(84% 0.005 258.4)",
+          "oklch(95% 0.002 258.4)"
+        ]
+      },
+      "night-code-ink": {
+        "role": "neutral",
+        "displayName": "代码字 Code Ink",
+        "canonical": "#C7D3E3",
+        "cssVar": "--code-ink",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.018 255.6)",
+          "oklch(26% 0.026 255.6)",
+          "oklch(38% 0.026 255.6)",
+          "oklch(49% 0.026 255.6)",
+          "oklch(61% 0.026 255.6)",
+          "oklch(72% 0.026 255.6)",
+          "oklch(84% 0.018 255.6)",
+          "oklch(95% 0.007 255.6)"
+        ]
+      },
+      "night-file": {
+        "role": "neutral",
+        "displayName": "票据底 Ticket",
+        "canonical": "#0F1215",
+        "cssVar": "--file",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.005 248.3)",
+          "oklch(26% 0.008 248.3)",
+          "oklch(38% 0.008 248.3)",
+          "oklch(49% 0.008 248.3)",
+          "oklch(61% 0.008 248.3)",
+          "oklch(72% 0.008 248.3)",
+          "oklch(84% 0.006 248.3)",
+          "oklch(95% 0.002 248.3)"
+        ]
+      },
+      "night-link": {
+        "role": "neutral",
+        "displayName": "链接 Link（墨色加下划线）",
+        "canonical": "#ECE8DD",
+        "cssVar": "--link",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.010 90.2)",
+          "oklch(26% 0.015 90.2)",
+          "oklch(38% 0.015 90.2)",
+          "oklch(49% 0.015 90.2)",
+          "oklch(61% 0.015 90.2)",
+          "oklch(72% 0.015 90.2)",
+          "oklch(84% 0.011 90.2)",
+          "oklch(95% 0.004 90.2)"
+        ]
+      },
+      "night-scrim": {
+        "role": "neutral",
+        "displayName": "灯箱遮罩 Scrim",
+        "canonical": "rgba(6, 7, 9, .94)",
+        "cssVar": "--scrim",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.004 262.0)",
+          "oklch(26% 0.006 262.0)",
+          "oklch(38% 0.006 262.0)",
+          "oklch(49% 0.006 262.0)",
+          "oklch(61% 0.006 262.0)",
+          "oklch(72% 0.006 262.0)",
+          "oklch(84% 0.004 262.0)",
+          "oklch(95% 0.001 262.0)"
+        ]
+      },
+      "night-pick": {
+        "role": "primary",
+        "displayName": "选区 Selection",
+        "canonical": "#F5A623",
+        "cssVar": "--pick",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.108 73.0)",
+          "oklch(26% 0.159 73.0)",
+          "oklch(38% 0.159 73.0)",
+          "oklch(49% 0.159 73.0)",
+          "oklch(61% 0.159 73.0)",
+          "oklch(72% 0.159 73.0)",
+          "oklch(84% 0.114 73.0)",
+          "oklch(95% 0.040 73.0)"
+        ]
+      },
+      "night-pick-ink": {
+        "role": "neutral",
+        "displayName": "选区字 Selection Ink",
+        "canonical": "#0D0F12",
+        "cssVar": "--pick-ink",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.005 258.4)",
+          "oklch(26% 0.007 258.4)",
+          "oklch(38% 0.007 258.4)",
+          "oklch(49% 0.007 258.4)",
+          "oklch(61% 0.007 258.4)",
+          "oklch(72% 0.007 258.4)",
+          "oklch(84% 0.005 258.4)",
+          "oklch(95% 0.002 258.4)"
+        ]
+      },
+      "day-board": {
+        "role": "neutral",
+        "displayName": "冷白 Board White",
+        "canonical": "#EDEFF2",
+        "cssVar": "--board",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.003 258.3)",
+          "oklch(26% 0.005 258.3)",
+          "oklch(38% 0.005 258.3)",
+          "oklch(49% 0.005 258.3)",
+          "oklch(61% 0.005 258.3)",
+          "oklch(72% 0.005 258.3)",
+          "oklch(84% 0.003 258.3)",
+          "oklch(95% 0.001 258.3)"
+        ]
+      },
+      "day-panel": {
+        "role": "neutral",
+        "displayName": "阅读区白 Reader Panel",
+        "canonical": "#FBFBFC",
+        "cssVar": "--panel",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(49% 0.000 0.0)",
+          "oklch(61% 0.000 0.0)",
+          "oklch(72% 0.000 0.0)",
+          "oklch(84% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "day-ink": {
+        "role": "neutral",
+        "displayName": "海军蓝墨 Airport Navy",
+        "canonical": "#0B1F3A",
+        "cssVar": "--ink",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.040 256.7)",
+          "oklch(26% 0.058 256.7)",
+          "oklch(38% 0.058 256.7)",
+          "oklch(49% 0.058 256.7)",
+          "oklch(61% 0.058 256.7)",
+          "oklch(72% 0.058 256.7)",
+          "oklch(84% 0.042 256.7)",
+          "oklch(95% 0.015 256.7)"
+        ]
+      },
+      "day-strong": {
+        "role": "neutral",
+        "displayName": "深海军蓝 Strong Navy",
+        "canonical": "#061429",
+        "cssVar": "--strong",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.032 257.7)",
+          "oklch(26% 0.047 257.7)",
+          "oklch(38% 0.047 257.7)",
+          "oklch(49% 0.047 257.7)",
+          "oklch(61% 0.047 257.7)",
+          "oklch(72% 0.047 257.7)",
+          "oklch(84% 0.034 257.7)",
+          "oklch(95% 0.012 257.7)"
+        ]
+      },
+      "day-sub": {
+        "role": "neutral",
+        "displayName": "雾蓝灰 Mist Slate",
+        "canonical": "#52607A",
+        "cssVar": "--sub",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.031 262.7)",
+          "oklch(26% 0.045 262.7)",
+          "oklch(38% 0.045 262.7)",
+          "oklch(49% 0.045 262.7)",
+          "oklch(61% 0.045 262.7)",
+          "oklch(72% 0.045 262.7)",
+          "oklch(84% 0.033 262.7)",
+          "oklch(95% 0.012 262.7)"
+        ]
+      },
+      "day-dim": {
+        "role": "neutral",
+        "displayName": "浅雾灰 Dim（只给滚动条）",
+        "canonical": "#949DAD",
+        "cssVar": "--dim",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.017 262.1)",
+          "oklch(26% 0.026 262.1)",
+          "oklch(38% 0.026 262.1)",
+          "oklch(49% 0.026 262.1)",
+          "oklch(61% 0.026 262.1)",
+          "oklch(72% 0.026 262.1)",
+          "oklch(84% 0.018 262.1)",
+          "oklch(95% 0.006 262.1)"
+        ]
+      },
+      "day-time": {
+        "role": "neutral",
+        "displayName": "海军蓝时刻 Navy Time",
+        "canonical": "#0B1F3A",
+        "cssVar": "--time",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.040 256.7)",
+          "oklch(26% 0.058 256.7)",
+          "oklch(38% 0.058 256.7)",
+          "oklch(49% 0.058 256.7)",
+          "oklch(61% 0.058 256.7)",
+          "oklch(72% 0.058 256.7)",
+          "oklch(84% 0.042 256.7)",
+          "oklch(95% 0.015 256.7)"
+        ]
+      },
+      "day-sel": {
+        "role": "primary",
+        "displayName": "信号黄 Signal Yellow",
+        "canonical": "#FFD84D",
+        "cssVar": "--sel",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.107 93.0)",
+          "oklch(26% 0.157 93.0)",
+          "oklch(38% 0.157 93.0)",
+          "oklch(49% 0.157 93.0)",
+          "oklch(61% 0.157 93.0)",
+          "oklch(72% 0.157 93.0)",
+          "oklch(84% 0.112 93.0)",
+          "oklch(95% 0.040 93.0)"
+        ]
+      },
+      "day-hover": {
+        "role": "neutral",
+        "displayName": "悬停底 Row Hover",
+        "canonical": "#E3E6EB",
+        "cssVar": "--hover",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.005 260.7)",
+          "oklch(26% 0.008 260.7)",
+          "oklch(38% 0.008 260.7)",
+          "oklch(49% 0.008 260.7)",
+          "oklch(61% 0.008 260.7)",
+          "oklch(72% 0.008 260.7)",
+          "oklch(84% 0.005 260.7)",
+          "oklch(95% 0.002 260.7)"
+        ]
+      },
+      "day-chip": {
+        "role": "neutral",
+        "displayName": "按钮底 Chip",
+        "canonical": "#DFE3E9",
+        "cssVar": "--chip",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.006 258.3)",
+          "oklch(26% 0.009 258.3)",
+          "oklch(38% 0.009 258.3)",
+          "oklch(49% 0.009 258.3)",
+          "oklch(61% 0.009 258.3)",
+          "oklch(72% 0.009 258.3)",
+          "oklch(84% 0.007 258.3)",
+          "oklch(95% 0.002 258.3)"
+        ]
+      },
+      "day-chip-hi": {
+        "role": "neutral",
+        "displayName": "按钮悬停 Chip Hover",
+        "canonical": "#D2D8E0",
+        "cssVar": "--chip-hi",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.009 255.5)",
+          "oklch(26% 0.013 255.5)",
+          "oklch(38% 0.013 255.5)",
+          "oklch(49% 0.013 255.5)",
+          "oklch(61% 0.013 255.5)",
+          "oklch(72% 0.013 255.5)",
+          "oklch(84% 0.009 255.5)",
+          "oklch(95% 0.003 255.5)"
+        ]
+      },
+      "day-on": {
+        "role": "neutral",
+        "displayName": "按下底 Pressed",
+        "canonical": "#0B1F3A",
+        "cssVar": "--on",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.040 256.7)",
+          "oklch(26% 0.058 256.7)",
+          "oklch(38% 0.058 256.7)",
+          "oklch(49% 0.058 256.7)",
+          "oklch(61% 0.058 256.7)",
+          "oklch(72% 0.058 256.7)",
+          "oklch(84% 0.042 256.7)",
+          "oklch(95% 0.015 256.7)"
+        ]
+      },
+      "day-on-ink": {
+        "role": "neutral",
+        "displayName": "按下字 Pressed Ink",
+        "canonical": "#FFFFFF",
+        "cssVar": "--on-ink",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(49% 0.000 0.0)",
+          "oklch(61% 0.000 0.0)",
+          "oklch(72% 0.000 0.0)",
+          "oklch(84% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "day-field": {
+        "role": "neutral",
+        "displayName": "输入框底 Field",
+        "canonical": "#FFFFFF",
+        "cssVar": "--field",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(49% 0.000 0.0)",
+          "oklch(61% 0.000 0.0)",
+          "oklch(72% 0.000 0.0)",
+          "oklch(84% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "day-line": {
+        "role": "neutral",
+        "displayName": "发丝线 Hairline",
+        "canonical": "rgba(11, 31, 58, .12)",
+        "cssVar": "--line",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.040 256.7)",
+          "oklch(26% 0.058 256.7)",
+          "oklch(38% 0.058 256.7)",
+          "oklch(49% 0.058 256.7)",
+          "oklch(61% 0.058 256.7)",
+          "oklch(72% 0.058 256.7)",
+          "oklch(84% 0.042 256.7)",
+          "oklch(95% 0.015 256.7)"
+        ]
+      },
+      "day-ok": {
+        "role": "status",
+        "displayName": "可读绿 Ready Green",
+        "canonical": "#0B6B47",
+        "cssVar": "--ok",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.069 160.8)",
+          "oklch(26% 0.101 160.8)",
+          "oklch(38% 0.101 160.8)",
+          "oklch(49% 0.101 160.8)",
+          "oklch(61% 0.101 160.8)",
+          "oklch(72% 0.101 160.8)",
+          "oklch(84% 0.072 160.8)",
+          "oklch(95% 0.026 160.8)"
+        ]
+      },
+      "day-warn": {
+        "role": "status",
+        "displayName": "深琥珀 Pending Amber",
+        "canonical": "#8A4D00",
+        "cssVar": "--warn",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.076 61.6)",
+          "oklch(26% 0.111 61.6)",
+          "oklch(38% 0.111 61.6)",
+          "oklch(49% 0.111 61.6)",
+          "oklch(61% 0.111 61.6)",
+          "oklch(72% 0.111 61.6)",
+          "oklch(84% 0.080 61.6)",
+          "oklch(95% 0.028 61.6)"
+        ]
+      },
+      "day-bad": {
+        "role": "status",
+        "displayName": "故障红 Fault Red",
+        "canonical": "#C2312B",
+        "cssVar": "--bad",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.124 27.6)",
+          "oklch(26% 0.183 27.6)",
+          "oklch(38% 0.183 27.6)",
+          "oklch(49% 0.183 27.6)",
+          "oklch(61% 0.183 27.6)",
+          "oklch(72% 0.183 27.6)",
+          "oklch(84% 0.131 27.6)",
+          "oklch(95% 0.046 27.6)"
+        ]
+      },
+      "day-hold-fill": {
+        "role": "primary",
+        "displayName": "信号黄灌满 Hold Fill",
+        "canonical": "#FFD84D",
+        "cssVar": "--hold-fill",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.107 93.0)",
+          "oklch(26% 0.157 93.0)",
+          "oklch(38% 0.157 93.0)",
+          "oklch(49% 0.157 93.0)",
+          "oklch(61% 0.157 93.0)",
+          "oklch(72% 0.157 93.0)",
+          "oklch(84% 0.112 93.0)",
+          "oklch(95% 0.040 93.0)"
+        ]
+      },
+      "day-code": {
+        "role": "neutral",
+        "displayName": "代码块底 Code",
+        "canonical": "#EDEFF2",
+        "cssVar": "--code",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.003 258.3)",
+          "oklch(26% 0.005 258.3)",
+          "oklch(38% 0.005 258.3)",
+          "oklch(49% 0.005 258.3)",
+          "oklch(61% 0.005 258.3)",
+          "oklch(72% 0.005 258.3)",
+          "oklch(84% 0.003 258.3)",
+          "oklch(95% 0.001 258.3)"
+        ]
+      },
+      "day-code-ink": {
+        "role": "neutral",
+        "displayName": "代码字 Code Ink",
+        "canonical": "#0B1F3A",
+        "cssVar": "--code-ink",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.040 256.7)",
+          "oklch(26% 0.058 256.7)",
+          "oklch(38% 0.058 256.7)",
+          "oklch(49% 0.058 256.7)",
+          "oklch(61% 0.058 256.7)",
+          "oklch(72% 0.058 256.7)",
+          "oklch(84% 0.042 256.7)",
+          "oklch(95% 0.015 256.7)"
+        ]
+      },
+      "day-file": {
+        "role": "neutral",
+        "displayName": "票据底 Ticket",
+        "canonical": "#EDEFF2",
+        "cssVar": "--file",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.003 258.3)",
+          "oklch(26% 0.005 258.3)",
+          "oklch(38% 0.005 258.3)",
+          "oklch(49% 0.005 258.3)",
+          "oklch(61% 0.005 258.3)",
+          "oklch(72% 0.005 258.3)",
+          "oklch(84% 0.003 258.3)",
+          "oklch(95% 0.001 258.3)"
+        ]
+      },
+      "day-link": {
+        "role": "neutral",
+        "displayName": "链接 Link（墨色加下划线）",
+        "canonical": "#0B1F3A",
+        "cssVar": "--link",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.040 256.7)",
+          "oklch(26% 0.058 256.7)",
+          "oklch(38% 0.058 256.7)",
+          "oklch(49% 0.058 256.7)",
+          "oklch(61% 0.058 256.7)",
+          "oklch(72% 0.058 256.7)",
+          "oklch(84% 0.042 256.7)",
+          "oklch(95% 0.015 256.7)"
+        ]
+      },
+      "day-scrim": {
+        "role": "neutral",
+        "displayName": "灯箱遮罩 Scrim",
+        "canonical": "rgba(237, 239, 242, .97)",
+        "cssVar": "--scrim",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.003 258.3)",
+          "oklch(26% 0.005 258.3)",
+          "oklch(38% 0.005 258.3)",
+          "oklch(49% 0.005 258.3)",
+          "oklch(61% 0.005 258.3)",
+          "oklch(72% 0.005 258.3)",
+          "oklch(84% 0.003 258.3)",
+          "oklch(95% 0.001 258.3)"
+        ]
+      },
+      "day-pick": {
+        "role": "neutral",
+        "displayName": "选区 Selection",
+        "canonical": "#0B1F3A",
+        "cssVar": "--pick",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.040 256.7)",
+          "oklch(26% 0.058 256.7)",
+          "oklch(38% 0.058 256.7)",
+          "oklch(49% 0.058 256.7)",
+          "oklch(61% 0.058 256.7)",
+          "oklch(72% 0.058 256.7)",
+          "oklch(84% 0.042 256.7)",
+          "oklch(95% 0.015 256.7)"
+        ]
+      },
+      "day-pick-ink": {
+        "role": "neutral",
+        "displayName": "选区字 Selection Ink",
+        "canonical": "#FFFFFF",
+        "cssVar": "--pick-ink",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(49% 0.000 0.0)",
+          "oklch(61% 0.000 0.0)",
+          "oklch(72% 0.000 0.0)",
+          "oklch(84% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "阅读区帖子标题，全页最大的字；窄屏 25px。"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "顶栏「新帖」，只此一处。"
+      },
+      "departure-time": {
+        "displayName": "Departure Time",
+        "purpose": "出发行时间和批号；Bahnschrift 等宽数字，font-stretch 87.5%；窄屏 17px。"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "出发行的帖子标题，一行里最亮的字。"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "界面默认字号。"
+      },
+      "reading": {
+        "displayName": "Reading",
+        "purpose": "正文 iframe 的正文。"
+      },
+      "reading-h1": {
+        "displayName": "Reading H1",
+        "purpose": "正文里的一级小标题。"
+      },
+      "reading-h2": {
+        "displayName": "Reading H2",
+        "purpose": "正文里的二级小标题。"
+      },
+      "reading-h3": {
+        "displayName": "Reading H3",
+        "purpose": "正文里的三级小标题。"
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "长按清空、附件下载、阅读区元信息。"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "站台开关、状态灯。"
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "出发行元信息、状态列、附件状态。"
+      },
+      "column": {
+        "displayName": "Column",
+        "purpose": "「时间 / 帖子 / 状态」列头。"
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "正文代码块；行内代码 .86em。"
+      }
+    },
+    "shadows": [
+      {
+        "name": "lightbox-lift",
+        "value": "0 12px 48px rgba(0, 0, 0, .35)",
+        "purpose": "灯箱里的大图，唯一的投影。"
+      },
+      {
+        "name": "field-ring",
+        "value": "inset 0 0 0 1px var(--line)",
+        "purpose": "搜索框静止时的 1px 内描边。"
+      },
+      {
+        "name": "field-ring-focus",
+        "value": "inset 0 0 0 1.5px var(--time)",
+        "purpose": "搜索框聚焦时整圈换成时刻色。"
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "--ease：翻牌、长按回弹、窄屏阅读区滑入。"
+      },
+      {
+        "name": "ease-depart",
+        "value": "cubic-bezier(.5, 0, .75, 0)",
+        "purpose": "发车离场的加速曲线。"
+      },
+      {
+        "name": "row-hover",
+        "value": ".12s",
+        "purpose": "出发行悬停底色。"
+      },
+      {
+        "name": "control-hover",
+        "value": ".15s",
+        "purpose": "站台开关、按钮、图标、搜索描边的底色和字色过渡。"
+      },
+      {
+        "name": "reveal-delay",
+        "value": ".3s",
+        "purpose": "次要操作离开后延迟隐藏（日夜开关、全选 / 全不选）。"
+      },
+      {
+        "name": "hold",
+        "value": "1s linear",
+        "purpose": "长按清空的灌满时长；松手回退 .3s --ease，按下缩放 .2s 到 .97。"
+      },
+      {
+        "name": "arrive-flip",
+        "value": ".6s var(--ease), stagger 70ms",
+        "purpose": "新帖进站时时间逐位翻牌（rotateX -92deg 到 0）。"
+      },
+      {
+        "name": "arrive-glow",
+        "value": "2.4s ease-out",
+        "purpose": "新帖进站整行从 --hover 底淡出。"
+      },
+      {
+        "name": "depart",
+        "value": ".5s cubic-bezier(.5, 0, .75, 0), stagger 22ms (cap 24 rows)",
+        "purpose": "清空本批时逐行上移 18px 并淡出。"
+      },
+      {
+        "name": "reader-slide",
+        "value": ".38s var(--ease)",
+        "purpose": "窄屏阅读区从右边滑入。"
+      },
+      {
+        "name": "lightbox-fade",
+        "value": ".2s ease-out",
+        "purpose": "灯箱淡入。"
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "翻牌、光晕、发车、滑入、灯箱淡入全部改为直接切换。"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "max-width: 900px",
+        "purpose": "单栏，--pad 24px，状态列隐藏，阅读区变全屏滑入层。"
+      },
+      {
+        "name": "touch",
+        "value": "hover: none",
+        "purpose": "次要操作常显。"
+      }
+    ],
+    "themes": {
+      "selector": "html[data-theme=\"night\" | \"day\"]",
+      "colorKeyPrefix": {
+        "night": "night-",
+        "day": "day-"
+      },
+      "mode": "html[data-mode] = auto | day | night；auto 在 7:00 到 19:00 为日屏，每分钟复查；?theme= 和 localStorage lda.theme 可固定。",
+      "frame": "正文 iframe 的样式由 app.js 的 frameCss() 读取当前主题变量生成，切屏时重写。"
+    }
+  },
+  "components": [
+    {
+      "name": "出发行 Departure Row",
+      "kind": "custom",
+      "refersTo": "departure-row",
+      "description": "出发屏的一行：琥珀时刻、帖子标题加元信息、状态字；悬停抬一级底色，当前行抬到 --sel（日屏整行信号黄，元信息和状态换成海军蓝），已读行标题和时间退成站台灰，没有分割线。",
+      "html": "<ol class=\"ds-rows\"><li><button type=\"button\" class=\"ds-row\" aria-current=\"true\"><time class=\"ds-time\">05:07</time><span><span class=\"ds-row-title\">写了个命令行代理启动器，给不认系统代理的软件用</span><span class=\"ds-row-meta\"><span class=\"ds-cat\"><i class=\"ds-sq\" style=\"background:#0088CC\"></i>搞七捻三 Lv1</span><span>pinecone</span><span>1 图</span><span>1 附件</span></span></span><span class=\"ds-st\">正在看</span></button></li><li><button type=\"button\" class=\"ds-row\"><time class=\"ds-time\">03:35</time><span><span class=\"ds-row-title\">第一次发帖，想问问大家平时怎么整理收藏的教程</span><span class=\"ds-row-meta\"><span class=\"ds-cat\"><i class=\"ds-sq\" style=\"background:#D12C25\"></i>福利羊毛</span><span>lanxi</span></span></span><span class=\"ds-st ds-st-wait\">补正文</span></button></li><li><button type=\"button\" class=\"ds-row\"><time class=\"ds-time\">03:28</time><span><span class=\"ds-row-title\">图片生成每天的次数用完了，去哪里查剩余额度？</span><span class=\"ds-row-meta\"><span class=\"ds-cat\"><i class=\"ds-sq\" style=\"background:#0088CC\"></i>开发调优 Lv1</span><span>morning_tea</span><span>1 回复</span></span></span><span class=\"ds-st\">可读</span></button></li><li><button type=\"button\" class=\"ds-row ds-row-read\"><time class=\"ds-time\">03:23</time><span><span class=\"ds-row-title\">新开的 VPS 网络测试结果分享</span><span class=\"ds-row-meta\"><span class=\"ds-cat\"><i class=\"ds-sq\" style=\"background:#0088CC\"></i>开发调优 Lv1</span><span>baiyun</span><span>6 回复</span></span></span><span class=\"ds-st ds-st-read\">已读</span></button></li></ol>",
+      "css": ".ds-rows{list-style:none;margin:0;padding:0;background:var(--board,#0D0F12);font-family:\"Noto Sans SC\",\"Microsoft YaHei UI\",\"PingFang SC\",sans-serif}.ds-row{display:grid;grid-template-columns:62px minmax(0,1fr) 56px;column-gap:18px;width:100%;padding:13px 48px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;transition:background .12s}.ds-row:hover{background:var(--hover,#13161A)}.ds-row:focus-visible{outline:2px solid var(--time,#F5A623);outline-offset:-2px}.ds-time{font-family:Bahnschrift,\"DIN Alternate\",\"DIN Next\",\"Segoe UI\",\"Noto Sans SC\",sans-serif;font-variant-numeric:tabular-nums;font-stretch:87.5%;font-weight:600;font-size:19px;line-height:1.3;color:var(--time,#F5A623)}.ds-row-title{display:block;font-size:15.5px;line-height:1.5;font-weight:500;color:var(--ink,#ECE8DD);overflow-wrap:anywhere;text-wrap:pretty}.ds-row-meta{display:flex;flex-wrap:wrap;gap:0 12px;margin-top:3px;font-size:12.5px;color:var(--sub,#8E8B84)}.ds-cat{display:inline-flex;align-items:center;gap:6px}.ds-sq{display:inline-block;width:7px;height:7px;border-radius:2px;flex:none}.ds-st{padding-top:3px;font-size:12.5px;text-align:right;white-space:nowrap;color:var(--ok,#3CC488)}.ds-st-wait{color:var(--warn,#F5A623)}.ds-st-read{color:var(--sub,#8E8B84)}.ds-row-read .ds-row-title,.ds-row-read .ds-time{color:var(--sub,#8E8B84)}.ds-row[aria-current=\"true\"]{background:var(--sel,#1E2228)}.ds-row[aria-current=\"true\"] .ds-row-title{color:var(--strong,#FFFFFF)}.ds-row[aria-current=\"true\"] .ds-st{color:var(--time,#F5A623)}"
+    },
+    {
+      "name": "站台开关 Platform Chip",
+      "kind": "chip",
+      "refersTo": "platform-chip",
+      "description": "分区筛选：4px 圆角号牌，前置分区色方块和等宽计数。选中为 --chip 底，未选透明底、方块 35% 透明；「全部」选中时反白。筛选时末尾出现「全选 / 全不选」。",
+      "html": "<nav class=\"ds-plats\" aria-label=\"分区\"><button type=\"button\" class=\"ds-plat ds-plat-all\" aria-pressed=\"false\">全部<b>18</b></button><button type=\"button\" class=\"ds-plat\" aria-pressed=\"true\"><i class=\"ds-sq\" style=\"background:#0088CC\"></i>搞七捻三 Lv1<b>5</b></button><button type=\"button\" class=\"ds-plat\" aria-pressed=\"false\"><i class=\"ds-sq\" style=\"background:#32C3C3\"></i>开发调优<b>4</b></button><button type=\"button\" class=\"ds-plat\" aria-pressed=\"false\"><i class=\"ds-sq\" style=\"background:#D12C25\"></i>福利羊毛<b>2</b></button><span class=\"ds-plat-acts\"><button type=\"button\">全选</button><button type=\"button\">全不选</button></span></nav>",
+      "css": ".ds-plats{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-family:\"Noto Sans SC\",\"Microsoft YaHei UI\",\"PingFang SC\",sans-serif}.ds-plat{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 12px;border:0;border-radius:4px;background:transparent;color:var(--sub,#8E8B84);font:inherit;font-size:13px;line-height:1;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}.ds-plat .ds-sq{display:inline-block;width:8px;height:8px;border-radius:2px;opacity:.35;transition:opacity .15s}.ds-plat b{margin-left:4px;font-family:Bahnschrift,\"DIN Alternate\",\"DIN Next\",\"Segoe UI\",\"Noto Sans SC\",sans-serif;font-variant-numeric:tabular-nums;font-weight:400;font-size:12.5px}.ds-plat[aria-pressed=\"true\"]{background:var(--chip,#1A1D22);color:var(--ink,#ECE8DD)}.ds-plat[aria-pressed=\"true\"] .ds-sq{opacity:1}.ds-plat:hover{background:var(--chip-hi,#23272E);color:var(--ink,#ECE8DD)}.ds-plat:focus-visible{outline:2px solid var(--time,#F5A623);outline-offset:2px}.ds-plat-all[aria-pressed=\"true\"]{background:var(--on,#ECE8DD);color:var(--on-ink,#0D0F12);font-weight:700}.ds-plat-acts{display:inline-flex;gap:2px;margin-left:4px}.ds-plat-acts button{height:32px;padding:0 9px;border:0;border-radius:4px;background:none;color:var(--sub,#8E8B84);font:inherit;font-size:13px;cursor:pointer}.ds-plat-acts button:hover{color:var(--ink,#ECE8DD);background:var(--chip,#1A1D22)}"
+    },
+    {
+      "name": "长按清空 Hold to Depart",
+      "kind": "button",
+      "refersTo": "hold-button",
+      "description": "危险操作的唯一形式：按住约 1 秒，灌满色从左往右匀速灌满、按钮缩到 .97，完成后整屏发车；不弹确认框。真实页面由脚本加 data-holding，这里用 :active 近似。",
+      "html": "<button type=\"button\" class=\"ds-hold\"><span class=\"ds-hold-fill\" aria-hidden=\"true\"></span><span class=\"ds-hold-label\">按住清空本批</span></button>",
+      "css": ".ds-hold{position:relative;overflow:hidden;height:38px;padding:0 16px;border:0;border-radius:7px;background:var(--chip,#1A1D22);color:var(--ink,#ECE8DD);font-family:\"Noto Sans SC\",\"Microsoft YaHei UI\",\"PingFang SC\",sans-serif;font-size:13.5px;font-weight:600;cursor:pointer;white-space:nowrap;user-select:none;-webkit-user-select:none;touch-action:manipulation;transition:scale .2s cubic-bezier(.16,1,.3,1)}.ds-hold:hover{background:var(--chip-hi,#23272E)}.ds-hold:focus-visible{outline:2px solid var(--time,#F5A623);outline-offset:2px}.ds-hold-fill{position:absolute;inset:0;background:var(--hold-fill,rgba(245,166,35,.32));transform-origin:left;transform:scaleX(0);transition:transform .3s cubic-bezier(.16,1,.3,1)}.ds-hold-label{position:relative}.ds-hold:active,.ds-hold[data-holding]{scale:.97}.ds-hold:active .ds-hold-fill,.ds-hold[data-holding] .ds-hold-fill{transform:scaleX(1);transition:transform 1s linear}"
+    },
+    {
+      "name": "搜索框 Search Field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "40px 高、8px 圆角，1px 发丝线内描边；聚焦时整圈变 1.5px 时刻色，光标也是时刻色。",
+      "html": "<label class=\"ds-search\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"M16 16l4.5 4.5\"/></svg><input type=\"search\" placeholder=\"搜索标题、作者、标签\" aria-label=\"搜索\" autocomplete=\"off\"></label>",
+      "css": ".ds-search{display:flex;align-items:center;gap:10px;height:40px;padding:0 14px;border-radius:8px;background:var(--field,#13161A);box-shadow:inset 0 0 0 1px var(--line,rgba(236,232,221,.11));color:var(--sub,#8E8B84);font-family:\"Noto Sans SC\",\"Microsoft YaHei UI\",\"PingFang SC\",sans-serif;transition:box-shadow .15s}.ds-search:focus-within{box-shadow:inset 0 0 0 1.5px var(--time,#F5A623)}.ds-search svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}.ds-search input{flex:1;min-width:0;height:100%;border:0;outline:0;background:none;color:var(--ink,#ECE8DD);font:inherit;font-size:14px;caret-color:var(--time,#F5A623)}.ds-search input::placeholder{color:var(--sub,#8E8B84)}"
+    },
+    {
+      "name": "图标按钮 Icon Button",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "36×36、8px 圆角、无底色的线条图标按钮（日夜开关、返回、关闭灯箱）；悬停 --chip 底、墨色。日夜开关平时透明，顶栏悬停或聚焦时出现，触屏常显。",
+      "html": "<div class=\"ds-icons\"><button type=\"button\" class=\"ds-icon\" aria-label=\"日夜按时间自动切换\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4a8 8 0 0 1 0 16z\" fill=\"currentColor\" stroke=\"none\"/></svg></button><button type=\"button\" class=\"ds-icon\" aria-label=\"返回列表\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M15 5l-7 7 7 7\"/></svg></button></div>",
+      "css": ".ds-icons{display:flex;gap:6px}.ds-icon{display:grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:8px;background:none;color:var(--sub,#8E8B84);cursor:pointer;transition:background .15s,color .15s}.ds-icon:hover{background:var(--chip,#1A1D22);color:var(--ink,#ECE8DD)}.ds-icon:focus-visible{outline:2px solid var(--time,#F5A623);outline-offset:2px}.ds-icon svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}"
+    },
+    {
+      "name": "状态灯 Status Lights",
+      "kind": "custom",
+      "description": "顶栏的两盏灯（推送、补全）：7px 圆点加 13px 站台灰文字，圆点取可读绿、待办琥珀或故障红；悬停 title 给出原因。这里把三种状态并排展示。",
+      "html": "<div class=\"ds-lights\"><span class=\"ds-light\" title=\"用你的登录身份接收推送\"><i></i>推送 · 登录</span><span class=\"ds-light ds-light-warn\" title=\"还没拿到登录 key\"><i></i>推送 · 匿名</span><span class=\"ds-light ds-light-bad\" title=\"Chrome 扩展超过两分钟没来\"><i></i>扩展未连接</span></div>",
+      "css": ".ds-lights{display:flex;gap:15px;font-family:\"Noto Sans SC\",\"Microsoft YaHei UI\",\"PingFang SC\",sans-serif;font-size:13px;color:var(--sub,#8E8B84);white-space:nowrap}.ds-light{display:inline-flex;align-items:center;gap:7px}.ds-light i{width:7px;height:7px;border-radius:50%;background:var(--ok,#3CC488)}.ds-light-warn i{background:var(--warn,#F5A623)}.ds-light-bad i{background:var(--bad,#F0666B)}"
+    },
+    {
+      "name": "附件票据 File Ticket",
+      "kind": "card",
+      "refersTo": "file-ticket",
+      "description": "阅读区里唯一的底色块：文件图标、文件名、保存状态、下载按钮四列；票据之间 9px，不再往里套块。",
+      "html": "<ul class=\"ds-files\"><li class=\"ds-file\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z\"/><path d=\"M14 3v4h4\"/></svg><span class=\"ds-file-n\">proxy-launcher-demo.zip</span><span class=\"ds-file-s ds-file-ok\">已存本地 · 160 KB</span><a class=\"ds-file-a\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 4v11M7 10.5l5 5 5-5M5 20h14\"/></svg>下载</a></li><li class=\"ds-file\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z\"/><path d=\"M14 3v4h4\"/></svg><span class=\"ds-file-n\">screenshot-original.png</span><span class=\"ds-file-s ds-file-wait\">保存中</span><a class=\"ds-file-a\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5\"/></svg>原链接</a></li></ul>",
+      "css": ".ds-files{list-style:none;display:grid;gap:9px;margin:0;padding:0;font-family:\"Noto Sans SC\",\"Microsoft YaHei UI\",\"PingFang SC\",sans-serif}.ds-file{display:grid;grid-template-columns:20px minmax(0,1fr) auto auto;align-items:center;column-gap:15px;padding:14px 18px;border-radius:8px;background:var(--file,#0F1215)}.ds-file > svg{width:18px;height:18px;color:var(--sub,#8E8B84);fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}.ds-file-n{font-size:14.5px;font-weight:600;color:var(--ink,#ECE8DD);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ds-file-s{font-size:12.5px;color:var(--sub,#8E8B84);white-space:nowrap}.ds-file-ok{color:var(--ok,#3CC488)}.ds-file-wait{color:var(--warn,#F5A623)}.ds-file-a{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:6px;color:var(--ink,#ECE8DD);font-size:13.5px;font-weight:700;text-decoration:none;transition:background .15s}.ds-file-a:hover{background:var(--chip,#1A1D22)}.ds-file-a:focus-visible{outline:2px solid var(--time,#F5A623);outline-offset:2px}.ds-file-a svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}"
+    },
+    {
+      "name": "阅读区正文 Reading Frame",
+      "kind": "custom",
+      "description": "阅读区的标题和正文排版（正文在 sandbox iframe 里，样式由 frameCss() 用当前主题变量现场生成）：36px 标题、16px/1.95 正文、墨色加下划线的链接、--code 底的代码。",
+      "html": "<article class=\"ds-reading\"><h2 class=\"ds-reading-title\">写了个命令行代理启动器，给不认系统代理的软件用</h2><div class=\"ds-reading-meta\"><span>pinecone</span><span class=\"ds-num\">今天 05:07</span><span class=\"ds-reading-tag\">纯水</span></div><div class=\"ds-reading-body\"><p>默认走 7897 端口，要换端口：</p><pre><code>proxy-launcher.exe --proxy http://127.0.0.1:7890 -- app.exe</code></pre><p>参数说明看<code>-h, --help</code></p><p><a href=\"#\">proxy-launcher-demo.zip</a> (160.4 KB)</p></div></article>",
+      "css": ".ds-reading{max-width:880px;padding:66px 96px;background:var(--panel,#14171B);color:var(--ink,#ECE8DD);font-family:\"Noto Sans SC\",\"Microsoft YaHei UI\",\"PingFang SC\",sans-serif;-webkit-font-smoothing:antialiased}.ds-reading-title{margin:0;font-size:36px;line-height:1.32;font-weight:700;letter-spacing:-.01em;color:var(--strong,#FFFFFF);text-wrap:pretty}.ds-reading-meta{display:flex;flex-wrap:wrap;gap:6px 21px;margin-top:18px;font-size:13.5px;color:var(--sub,#8E8B84)}.ds-num{font-family:Bahnschrift,\"DIN Alternate\",\"DIN Next\",\"Segoe UI\",\"Noto Sans SC\",sans-serif;font-variant-numeric:tabular-nums}.ds-reading-tag::before{content:\"#\";opacity:.55}.ds-reading-body{margin-top:36px;font-size:16px;line-height:1.95;overflow-wrap:anywhere}.ds-reading-body p{margin:0 0 1em}.ds-reading-body a{color:var(--link,#ECE8DD);text-underline-offset:3px;text-decoration-thickness:1px}.ds-reading-body a:focus-visible{outline:2px solid var(--time,#F5A623);outline-offset:2px}.ds-reading-body code{font-family:\"Cascadia Mono\",Consolas,monospace;font-size:.86em;background:var(--code,#0D0F12);color:var(--code-ink,#C7D3E3);padding:.15em .45em;border-radius:5px}.ds-reading-body pre{margin:0 0 1em;padding:15px 18px;border-radius:8px;background:var(--code,#0D0F12);overflow:auto;font-size:13.5px;line-height:1.65}.ds-reading-body pre code{background:none;padding:0;font-size:inherit;color:var(--ink,#ECE8DD)}.ds-reading ::selection{background:var(--pick,#F5A623);color:var(--pick-ink,#0D0F12)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "出发信息屏（The Departures Board）",
+    "overview": "这一批新帖就是一块车站出发信息屏：每条帖子是一趟进站的车，时间、帖子、状态排成严格的三列，分区是站台，看完一批按住清空，整屏发车离场。识别度来自三样东西：整块的屏底色（屏黑或机场白）、DIN 系半窄等宽的时刻数字、只给时刻和「当前」的那一种强调色。明确拒绝的参照物是邮件客户端三栏：灰底、细线、蓝色点缀，这里一样都没有。\n\n这是 Operate 工具，标题是主角。1440×900 下左栏一屏能扫 7 到 8 行，行与行之间只靠留白分开，没有线、没有框。系统有两套屏，共用同一组角色变量：夜屏屏黑底、米白字、琥珀时刻；日屏是「机场白屏」，冷白底、深海军蓝字、当前行整行信号黄。默认按时钟切换（7:00 到 19:00 为日屏），也可以固定日屏或夜屏；主题在样式表加载前由 `<head>` 里的内联脚本写到 `html[data-theme]`，不会闪另一套颜色。\n\n动效只有两个签名动作：新帖进站时时间数字翻一次牌，清空本批时整屏逐行上滑离场。其余状态变化都是 .12 到 .2 秒的底色或字色过渡；系统设置减少动态效果时，签名动作直接切换。没有动态背景，没有装饰性动画。",
+    "keyCharacteristics": [
+      "两套整屏主题（夜屏、日屏），一组角色变量，由 `html[data-theme]` 切换",
+      "时间、批号、计数一律 Bahnschrift 等宽数字，时刻收窄到 87.5%",
+      "只有一种强调色：夜屏琥珀、日屏信号黄，只给时刻、当前和等待",
+      "平面，无阴影；层级靠底色台阶",
+      "分隔只靠留白，没有分割线，不套框",
+      "次要操作按意图出现，危险操作长按确认"
+    ],
+    "rules": [
+      {
+        "name": "The Amber Clock Rule（琥珀只报时）",
+        "body": "夜屏的琥珀只给时刻、批号、当前、等待和焦点；不做按钮底色、不做标题字色、不做装饰。日屏的黄只以整块底色出现，黄块上写海军蓝。",
+        "section": "colors"
+      },
+      {
+        "name": "The Data Square Rule（分区色只进方块）",
+        "body": "分区颜色只画在 2px 圆角的小方块里，不染文字、不铺底色、不做边框或侧条。",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Blue Rule（链接不染蓝）",
+        "body": "链接用墨色加下划线（偏移 3px、粗 1px），原帖链接平时不带线、悬停才出下划线。没有蓝色点缀，这是和邮件客户端划清界限的地方。",
+        "section": "colors"
+      },
+      {
+        "name": "The Same Roles Rule（两屏一组角色）",
+        "body": "新界面只引用角色变量（`--board`、`--ink`、`--time`……），不写死某一屏的色值；两屏的差异全部由 `html[data-theme]` 下的变量承担。正文 iframe 的样式也从这些变量现取，切屏时重写。",
+        "section": "colors"
+      },
+      {
+        "name": "The Flip-Digit Numerals Rule（数据位用站牌字）",
+        "body": "凡是时间和计数都加 `.num`（Bahnschrift 加 `tabular-nums`），时刻再收窄到 87.5%；中文字体的数字不出现在数据位上。",
+        "section": "typography"
+      },
+      {
+        "name": "The Title Leads Rule（标题领跑）",
+        "body": "一行里只有标题用 15.5px、500、墨色；分区、作者、图数一律 12.5px 站台灰。已读行把标题和时间一起退成站台灰，状态写「已读」。",
+        "section": "typography"
+      },
+      {
+        "name": "The Lift-Not-Stripe Rule（抬底色，不加侧条）",
+        "body": "当前行只把整行底色抬一级（夜屏 `night-sel`，日屏整行信号黄），不加左侧色条、不加描边、不加阴影。",
+        "section": "elevation"
+      },
+      {
+        "name": "The Flat Board Rule（屏是平的）",
+        "body": "静止的界面没有投影；要分层就换一级底色。",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** 让行与行、组与组之间只靠留白分开，留白按常规的 1.5 倍放（行内 13px，组间 18 到 36px，列边距 48px）。",
+      "**Do** 所有时间和计数用 `.num`（Bahnschrift、`tabular-nums`），时刻再收窄到 87.5%。",
+      "**Do** 当前项只抬一级底色：夜屏 `--sel`，日屏整行信号黄配海军蓝字。",
+      "**Do** 次要操作平时隐藏，悬停、聚焦或开始操作时出现，离开后延迟 .3s 再隐藏；触屏设备上常显。",
+      "**Do** 危险操作用长按确认（按住约 1 秒，灌满色从左往右），不弹确认框。",
+      "**Do** 只引用角色变量写颜色，新组件在夜屏和日屏下都要成立。",
+      "**Do** 主题浏览器表面：选区、光标、焦点环、滚动条都从调色板取色。",
+      "**Do** 界面文字一律简体中文。",
+      "**Do** 以浏览器真实渲染画面验收，桌面 1440 宽、手机 375 宽各看一遍，日屏夜屏都看。"
+    ],
+    "donts": [
+      "**Don't** 做成邮件客户端三栏：灰底、细线、蓝色点缀。",
+      "**Don't** 大框套小框；附件票据和正文里的代码、引用块就是最多一层。",
+      "**Don't** 加多余的分割线；发丝线只给搜索框描边和正文里的表格、`<hr>`。",
+      "**Don't** 写标语、副标题、眉题或解释性说明文字。",
+      "**Don't** 给选中行加侧边色条、描边或阴影。",
+      "**Don't** 把分区颜色用在方块以外的地方。",
+      "**Don't** 用琥珀或信号黄做装饰、按钮底色或大段文字色；日屏不用黄色写字。",
+      "**Don't** 加动态背景或装饰性动画；动效只有进站翻牌和发车离场。",
+      "**Don't** 给静止的界面加投影。"
+    ]
+  }
+}

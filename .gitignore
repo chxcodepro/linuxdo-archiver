@@ -1,0 +1,23 @@
+# 打包产物和打包用的虚拟环境
+.venv-build/
+build/
+dist/
+downloads/
+__pycache__/
+*.pyc
+
+# 本机存档数据（数据库、图片附件、日志）
+data/
+*.log
+
+# 测试时生成的截图、浏览器配置和临时数据
+tests/shots/
+tests/.shots-profile/
+tests/dev-data/
+tests/setup-test/
+
+# Impeccable 的本地缓存（mocks、questions、review 目录里各自有 .gitignore）
+.impeccable/hook.cache.json
+
+# 临时脚本和备份
+tests/tmp/

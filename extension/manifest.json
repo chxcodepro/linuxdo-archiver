@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "LINUX DO 新帖存档助手",
+  "version": "1.1.0",
+  "description": "把 linux.do 新帖的标题和首帖正文补到本机的存档程序里",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "alarms",
+    "background",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://linux.do/*",
+    "https://*.ldstatic.com/*",
+    "http://127.0.0.1:18765/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://linux.do/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
